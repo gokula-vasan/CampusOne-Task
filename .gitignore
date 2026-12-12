@@ -1,0 +1,30 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.docker.example
+
+# Build output and dependencies
+**/node_modules/
+**/dist/
+**/target/
+*.class
+*.jar
+*.log
+
+# Local uploads and IDE state
+**/uploads/
+.idea/
+.vscode/
+*.iml
+
+# Local data, test exports, and database inspection scratch files
+/staff.tok
+/meta.json
+/rr.json
+/up.json
+/test-accounts.xlsx
+/test.pdf
+/backend/seed.sql
+/backend/Q*.java
+/backend/Q*.class
